@@ -1,0 +1,37 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Página-1" id="EWq4BZWIMOhs_gcmJoX5">
+    <mxGraphModel dx="774" dy="435" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="N3dYggXRpsXx8mU-mcFK-4" edge="1" parent="1" source="N3dYggXRpsXx8mU-mcFK-1" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;" target="N3dYggXRpsXx8mU-mcFK-2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="N3dYggXRpsXx8mU-mcFK-1" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.start_2;whiteSpace=wrap;" value="INICIO" vertex="1">
+          <mxGeometry height="100" width="100" x="350" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="N3dYggXRpsXx8mU-mcFK-6" edge="1" parent="1" source="N3dYggXRpsXx8mU-mcFK-2" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;" target="N3dYggXRpsXx8mU-mcFK-5" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="N3dYggXRpsXx8mU-mcFK-2" parent="1" style="shape=parallelogram;html=1;strokeWidth=2;perimeter=parallelogramPerimeter;whiteSpace=wrap;rounded=1;arcSize=12;size=0.23;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Mostrar mensaje:&lt;div&gt;&amp;nbsp;&quot;Por favor, ingresar las&amp;nbsp;&lt;/div&gt;&lt;div&gt;medidas&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;de la pieza&amp;nbsp;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;del mueblo (en cms): &quot;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="220" x="290" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="N3dYggXRpsXx8mU-mcFK-9" edge="1" parent="1" source="N3dYggXRpsXx8mU-mcFK-5" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;" target="N3dYggXRpsXx8mU-mcFK-7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="N3dYggXRpsXx8mU-mcFK-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;fillColor=#fff2cc;strokeColor=#d6b656;" value="Convertir&amp;nbsp;&lt;div&gt;medida_en_pulgadas = medida_en_cms / 2.54&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="200" x="300" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="N3dYggXRpsXx8mU-mcFK-11" edge="1" parent="1" source="N3dYggXRpsXx8mU-mcFK-7" style="edgeStyle=none;curved=1;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;startSize=8;endSize=8;" target="N3dYggXRpsXx8mU-mcFK-10" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="N3dYggXRpsXx8mU-mcFK-7" parent="1" style="shape=parallelogram;html=1;strokeWidth=2;perimeter=parallelogramPerimeter;whiteSpace=wrap;rounded=1;arcSize=12;size=0.23;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&amp;nbsp;Mostrar mensaje:&amp;nbsp;&lt;div&gt;&quot;Las medidas en pulgadas&amp;nbsp;&lt;/div&gt;&lt;div&gt;de la pieza ingresada son: &quot;, medida_en_pulgadas&amp;nbsp;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="220" x="290" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="N3dYggXRpsXx8mU-mcFK-10" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.start_2;whiteSpace=wrap;" value="FIN" vertex="1">
+          <mxGeometry height="100" width="100" x="350" y="560" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
